@@ -1,1 +1,1 @@
-See my [article](Tinylisp.pdf) with explanation of the code and examples.
+See my [article](Tinylisp.pdf) with an in-depth explanation of the code and examples.
